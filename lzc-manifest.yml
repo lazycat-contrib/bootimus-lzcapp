@@ -22,8 +22,8 @@ usage: |
 services:
   bootimus:
     # garybowers/bootimus:0.1.76
-    # upstream: garybowers/bootimus:0.2.0
-    image: registry.lazycat.cloud/czyt/garybowers/bootimus:8a8976890ccae350
+    # upstream: garybowers/bootimus:0.2.1
+    image: registry.lazycat.cloud/czyt/garybowers/bootimus:835ee2f07a8602a8
     environment:
       - BOOTIMUS_TFTP_PORT=69
       - BOOTIMUS_HTTP_PORT=8080
